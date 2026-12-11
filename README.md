@@ -1,8 +1,9 @@
 # Vishakha Ahirwar | Portfolio
 
 Personal portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **Framer Motion**.
+Deployed on Vercel.
 
-Live: https://portfolio-vishakha-ahirwar.vercel.app
+Live demo: https://portfolio-vishakha-ahirwar.vercel.app
 
 ## Run locally
 
