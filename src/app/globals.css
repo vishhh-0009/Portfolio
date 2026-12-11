@@ -1,26 +1,159 @@
 @import "tailwindcss";
 
+/* Accent colour. The whole site uses the "purple" scale, so changing these
+   four values re-colours everything. Delete this block to get purple back. */
+@theme {
+  --color-purple-300: #fbd5a0;
+  --color-purple-400: #f5a24a;
+  --color-purple-500: #ee8a2a;
+  --color-purple-600: #d9731a;
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #09090d;
+  --foreground: #ffffff;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
 }
 
 body {
+  margin: 0;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-dm-sans), Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: #d9731a;
+  color: white;
+}
+
+.section-padding {
+  padding: 110px 24px;
+  scroll-margin-top: 75px;
+}
+
+.section-label {
+  color: #f5a24a;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.section-title {
+  font-size: clamp(2.3rem, 5vw, 3.8rem);
+  font-weight: 600;
+  letter-spacing: -1px;
+}
+
+h1,
+.section-title {
+  font-family: var(--font-fraunces), Georgia, serif;
+}
+
+.gradient-text {
+  color: #f5a24a;
+}
+
+.glass-card {
+  padding: 30px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 22px;
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.045),
+    rgba(255, 255, 255, 0.015)
+  );
+  transition:
+    border-color 0.3s,
+    transform 0.3s;
+}
+
+.glass-card:hover {
+  border-color: rgba(245, 162, 74, 0.45);
+  transform: translateY(-5px);
+}
+
+.skill-pill {
+  transition:
+    transform 0.2s,
+    background 0.2s,
+    border-color 0.2s;
+  padding: 9px 14px;
+  font-size: 13px;
+  color: #fbe3c2;
+  background: rgba(238, 138, 42, 0.12);
+  border: 1px solid rgba(238, 138, 42, 0.25);
+  border-radius: 999px;
+}
+
+.skill-pill:hover {
+  transform: translateY(-3px);
+  background: rgba(238, 138, 42, 0.28);
+  border-color: rgba(251, 213, 160, 0.6);
+}
+
+/* Cursor-following glow on project cards */
+.spotlight {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+
+.spotlight::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: none;
+  background: radial-gradient(
+    380px circle at var(--mx, 50%) var(--my, 50%),
+    rgba(245, 162, 74, 0.2),
+    transparent 65%
+  );
+}
+
+.spotlight:hover::before {
+  opacity: 1;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(30px, -35px);
+  }
+}
+
+.animate-float {
+  animation: float 9s ease-in-out infinite;
+}
+
+.animate-float-slow {
+  animation: float 13s ease-in-out infinite reverse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float,
+  .animate-float-slow {
+    animation: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .section-padding {
+    padding: 80px 22px;
+  }
+
+  .section-title {
+    letter-spacing: -0.5px;
+  }
 }
