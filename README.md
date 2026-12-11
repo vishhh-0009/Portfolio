@@ -2,6 +2,8 @@
 
 Personal portfolio built with **Next.js (App Router)**, **TypeScript**, **Tailwind CSS** and **Framer Motion**.
 
+Live: https://portfolio-vishakha-ahirwar.vercel.app
+
 ## Run locally
 
 ```bash
@@ -19,6 +21,3 @@ Open http://localhost:3000.
 - `src/data/education.ts`: education and CGPA
 - `public/images/profile.jpg`: profile photo
 
-## Deploy
-
-Push to GitHub and import the repo on [Vercel](https://vercel.com).
