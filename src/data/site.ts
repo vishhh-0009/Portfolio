@@ -5,5 +5,5 @@ export const site = {
   location: "Gwalior,Madhya Pradesh",
   github: "https://github.com/vishhh-0009",
   linkedin: "https://www.linkedin.com/in/vishakha-ahirwar",
-  resumeUrl: "/RESUME.pdf",
+  resumeUrl: "/Vishakha_Ahirwar_Resume.pdf",
 };
