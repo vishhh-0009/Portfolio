@@ -2,19 +2,32 @@ import type { SkillGroup } from "@/types";
 
 export const skillGroups: SkillGroup[] = [
   {
-    title: "Frontend Development",
-    skills: ["HTML", "CSS", "JavaScript", "TypeScript", "React.js", "Tailwind CSS", "Next.js"],
+    title: "Languages",
+    skills: ["C", "C++", "Python", "JavaScript", "TypeScript", "SQL"],
   },
   {
-    title: "Backend & Database",
-    skills: ["Node.js", "Express.js", "MongoDB", "MySQL", "REST APIs"],
+    title: "Frontend",
+    skills: ["HTML5", "CSS3", "React.js", "Next.js", "Tailwind CSS", "Vite"],
   },
   {
-    title: "Machine Learning",
-    skills: ["Python", "TensorFlow", "Pandas", "LSTM", "Streamlit"],
+    title: "Backend",
+    skills: ["Node.js", "Express.js", "REST APIs"],
   },
   {
-    title: "Programming & Tools",
-    skills: ["C++", "C", "Git", "GitHub", "VS Code", "Jupyter Notebook", "Postman"],
+    title: "Databases",
+    skills: ["MySQL", "MongoDB"],
+  },
+  {
+    title: "Developer Tools",
+    skills: [
+      "Git",
+      "GitHub",
+      "VS Code",
+      "Jupyter Notebook",
+      "Postman",
+      "MySQL Workbench",
+      "Vercel",
+      "Render",
+    ],
   },
 ];
